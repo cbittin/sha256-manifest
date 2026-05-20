@@ -1,0 +1,7 @@
+[project]
+name = "sha256-manifest"
+version = "0.1.0"
+description = "SHA-256 manifest builder and verifier for directory transfers"
+authors = [{ name = "Janneke Bauer" }]
+requires-python = ">=3.9"
+license = { text = "MIT" }
